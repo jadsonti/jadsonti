@@ -2,8 +2,6 @@
 
 Desenvolvedor **Full Stack** com foco em **backend Java**.
 
-Trabalho com construção e evolução de APIs, microsserviços e sistemas corporativos — do código à entrega com qualidade.
-
 ## 🛠️ Stack principal
 - **Backend:** Java · Spring Boot · Quarkus · Java EE
 - **Frontend:** React · Angular · Vue.js · React Native
