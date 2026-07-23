@@ -22,5 +22,6 @@ Alguns repositórios pinados no perfil mostram provas técnicas e aplicações f
 ## 📬 Contato
 - Email: jadsonjose.desenvolvedor@gmail.com
 - GitHub: [jadsonti](https://github.com/jadsonti)
+- Linkedin: [https://www.linkedin.com/in/jadsonhad/](https://www.linkedin.com/in/jadsonhad/)
 
 Aberto a oportunidades como **Desenvolvedor Java / Full Stack**.
